@@ -104,6 +104,13 @@
           "alt": "BEQSON AI консультант",
           "heading": "AI-консультант для бизнеса",
           "text": "AI-чат на сайте: рекомендации, услуги и связь с клиентами"
+        },
+        {
+          "href": "/ru/projects/#beqson",
+          "image": "/assets/project-covers/beqson.svg",
+          "alt": "Локализация и перевод",
+          "heading": "Локализация и перевод",
+          "text": "Русско-грузинский перевод, контроль качества, корректура, локализация приложений и игр"
         }
       ]
     },
@@ -232,6 +239,13 @@
           "alt": "BEQSON AI კონსულტანტი",
           "heading": "AI კონსულტანტი ბიზნესისთვის",
           "text": "AI ჩატი მომსახურებებზე და მომხმარებლის კითხვებზე"
+        },
+        {
+          "href": "/ka/projects/#beqson",
+          "image": "/assets/project-covers/beqson.svg",
+          "alt": "ლოკალიზაცია და თარგმნა",
+          "heading": "ლოკალიზაცია და თარგმნა",
+          "text": "რუსულ-ქართული თარგმანი, თარგმანის ხარისხის შემოწმება, კორექტურა, აპლიკაციებისა და თამაშების ლოკალიზაცია"
         }
       ]
     },
@@ -360,6 +374,13 @@
           "alt": "BEQSON AI Consultant",
           "heading": "AI Consultant for Business",
           "text": "AI chat for service guidance and visitor questions"
+        },
+        {
+          "href": "/en/projects/#beqson",
+          "image": "/assets/project-covers/beqson.svg",
+          "alt": "Localization Specialist / Translator",
+          "heading": "Localization Specialist / Translator",
+          "text": "Russian–Georgian localization, translation QA, proofreading, and app and game localization"
         }
       ]
     },

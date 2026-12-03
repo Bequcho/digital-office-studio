@@ -104,7 +104,8 @@ class BuildRegressionTests(unittest.TestCase):
                     self.assertEqual(len(page.select('section', **{'class': cls})), 1, cls)
                 for slug in ('audit', 'calculator', 'projects', 'tools'):
                     self.assertTrue(page.select('a', href=f'/{lang}/{slug}/'), slug)
-                self.assertEqual(len(page.select('a', **{'class': 'legacy-niche'})), 10)
+                self.assertEqual(len(page.select('a', **{'class': 'legacy-niche'})), 11)
+                self.assertTrue(page.select('a', href=f'/{lang}/projects/#beqson', **{'class': 'legacy-niche'}))
                 cards = [a for a in page.select('a') if 'beqson-work-card' in a.get('class', '').split()]
                 expected = {f'/{lang}/{slug}/' for slug in ('kakheti-wine-house','forme-home','meta-static-ads','motion-lab','ai-consultant')}
                 expected |= {f'/{lang}/projects/#{slug}' for slug in ('beqson','gsc','geo','redesign','industry','booth','brandkit','report','aivisual','packaging')}
